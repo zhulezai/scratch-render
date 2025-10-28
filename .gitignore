@@ -1,0 +1,7 @@
+/dist/
+/build/
+/cache/
+/logs/
+*.exe
+*.asar
+node_modules/
