@@ -5,3 +5,10 @@
 *.exe
 *.asar
 node_modules/
+
+# 忽略编译输出
+build/
+dist/
+
+# 忽略临时测试页面
+playground/

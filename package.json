@@ -27,7 +27,7 @@
     "tap": "tap test/unit test/integration",
     "test": "npm run lint && npm run docs && npm run build && npm run tap",
     "version": "json -f package.json -I -e \"this.repository.sha = '$(git log -n1 --pretty=format:%H)'\"",
-    "watch": "webpack --progress --watch --watch-poll"
+    "watch": "webpack --progress --watch"
   },
   "browserslist": [
     "Chrome >= 63",
