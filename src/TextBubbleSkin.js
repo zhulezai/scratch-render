@@ -8,7 +8,7 @@ const MarkdownParser = require('./util/markdown-parser');
 let activeBubbles = new Map(); // drawableID -> TextBubbleSkin实例
 
 const BubbleStyle = {
-    MAX_LINE_WIDTH: 250,
+    MAX_LINE_WIDTH: 150,  // 从250减少到150，适应竖屏宽度
     MIN_WIDTH: 30,
     STROKE_WIDTH: 1.5,
     PADDING: 4,
@@ -16,9 +16,9 @@ const BubbleStyle = {
     TAIL_HEIGHT: 6,
     
     FONT: 'Helvetica',
-    FONT_SIZE: 15,
+    FONT_SIZE: 13,        // 从15减少到13，让文字更紧凑
     FONT_HEIGHT_RATIO: 0.9,
-    LINE_HEIGHT: 28,
+    LINE_HEIGHT: 24,      // 从28减少到24，让行间距更紧凑
 
     COLORS: {
         BUBBLE_FILL: 'white',
@@ -26,8 +26,8 @@ const BubbleStyle = {
         TEXT_FILL: '#333333'
     },
     MAX_LINES: 8,
-    MAX_HEIGHT: 150,
-    MAX_WIDTH: 300,
+    MAX_HEIGHT: 200,      // 从150增加到280，利用竖屏的高度优势
+    MAX_WIDTH: 190,       // 从300减少到190，适应竖屏宽度
     ELLIPSIS: '......',
     Z_INDEX: -1,
     
